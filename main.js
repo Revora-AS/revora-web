@@ -26,22 +26,30 @@
     if (m) return m[1].toLowerCase() === "en" ? "en" : "no";
     var saved = store("revora-lang");
     if (saved === "en" || saved === "no") return saved;
-    var nav = (navigator.language || "nb").toLowerCase();
-    return /^(nb|nn|no)\b/.test(nav) ? "no" : "en";
+    /* Norsk er standard. Språket velges ikke ut fra nettleseren, slik at
+       søkemotorer (som leser med engelsk nettleser) indekserer den norske teksten. */
+    return "no";
   }
 
   function setLang(lang, persist) {
     root.setAttribute("data-lang", lang);
     root.setAttribute("lang", lang === "en" ? "en" : "nb");
-    document.title = META[lang].title;
+    var own = root.getAttribute("data-title-" + lang);
+    document.title = own || META[lang].title;
     var d = document.querySelector('meta[name="description"]');
-    if (d) d.setAttribute("content", META[lang].desc);
+    if (d) d.setAttribute("content", root.getAttribute("data-desc-" + lang) || META[lang].desc);
     var btns = document.querySelectorAll("[data-set-lang]");
     for (var i = 0; i < btns.length; i++) {
       btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-set-lang") === lang ? "true" : "false");
     }
     var burger = document.querySelector(".nav-burger");
     if (burger) burger.setAttribute("aria-label", lang === "en" ? "Open menu" : "Åpne meny");
+    var alts = document.querySelectorAll("img[data-alt-en]");
+    for (var k = 0; k < alts.length; k++) {
+      var im = alts[k];
+      if (!im.hasAttribute("data-alt-no")) im.setAttribute("data-alt-no", im.getAttribute("alt") || "");
+      im.setAttribute("alt", lang === "en" ? im.getAttribute("data-alt-en") : im.getAttribute("data-alt-no"));
+    }
     if (persist) store("revora-lang", lang);
   }
 
@@ -94,6 +102,39 @@
   }
   var opt = document.querySelectorAll("img[data-optional]");
   for (var j = 0; j < opt.length; j++) wirePhoto(opt[j]);
+
+  /* ── Galleri: store bilder med forrige/neste ──────────── */
+  var shots = document.querySelectorAll(".gallery a");
+  if (shots.length && window.HTMLDialogElement) {
+    var dlg = document.createElement("dialog"), at = 0;
+    dlg.className = "viewer";
+    dlg.innerHTML = '<img alt="" /><p aria-live="polite"></p><button type="button" data-v="-1">\u2190</button><button type="button" data-v="1">\u2192</button><button type="button" data-v="0">\u00d7</button>';
+    document.body.appendChild(dlg);
+    var big = dlg.querySelector("img"), count = dlg.querySelector("p");
+    var show = function (i) {
+      at = (i + shots.length) % shots.length;
+      big.src = shots[at].href; big.alt = shots[at].querySelector("img").alt;
+      count.textContent = (at + 1) + " / " + shots.length;
+    };
+    for (var g = 0; g < shots.length; g++) (function (i) {
+      shots[i].addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        var en = root.getAttribute("data-lang") === "en", b = dlg.querySelectorAll("button");
+        b[0].setAttribute("aria-label", en ? "Previous photo" : "Forrige bilde");
+        b[1].setAttribute("aria-label", en ? "Next photo" : "Neste bilde");
+        b[2].setAttribute("aria-label", en ? "Close" : "Lukk");
+        show(i); dlg.showModal();
+      });
+    })(g);
+    dlg.addEventListener("click", function (e) {
+      var v = e.target.getAttribute("data-v");
+      if (v === "0" || e.target === dlg) dlg.close(); else if (v) show(at + Number(v));
+    });
+    dlg.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") show(at - 1); else if (e.key === "ArrowRight") show(at + 1);
+    });
+  }
 
   /* ── Footer year ──────────────────────────────────────── */
   var y = document.getElementById("year");

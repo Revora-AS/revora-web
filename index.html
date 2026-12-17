@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="Revora AS" />
   <meta property="og:url" content="https://revora.no/" />
   <meta property="og:title" content="Revora AS — Investor i nordisk hotelleiendom" />
-  <meta property="og:description" content="Vi investerer i hotelleiendom i Norge, Sverige og Finland — med 30+ år hotelldrift i teamet." />
+  <meta property="og:description" content="Vi investerer i hotelleiendom i Norge, Sverige og Finland. Over 30 års erfaring fra hotelldrift i teamet." />
   <meta property="og:image" content="https://revora.no/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -25,520 +25,193 @@
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="preload" href="fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
   <script src="main.js"></script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Revora AS",
-    "url": "https://revora.no/",
-    "logo": "https://revora.no/apple-touch-icon.png",
-    "email": "post@revora.no",
-    "taxID": "937241860",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Bygdøy Allé 2",
-      "postalCode": "0257",
-      "addressLocality": "Oslo",
-      "addressCountry": "NO"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://revora.no/#organization",
+      "name": "Revora AS",
+      "legalName": "REVORA AS",
+      "alternateName": "Revora",
+      "url": "https://revora.no/",
+      "logo": "https://revora.no/apple-touch-icon.png",
+      "description": "Revora AS investerer i hotelleiendom og hotelldrift i Norge, Sverige og Finland.",
+      "email": "post@revora.no",
+      "taxID": "937241860",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Organisasjonsnummer (Brønnøysundregistrene)",
+        "value": "937241860"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bygdøy Allé 2",
+        "postalCode": "0257",
+        "addressLocality": "Oslo",
+        "addressCountry": "NO"
+      },
+      "areaServed": [
+        "NO",
+        "SE",
+        "FI"
+      ],
+      "founder": [
+        {
+          "@type": "Person",
+          "name": "Svein Arild Steen-Mevold",
+          "jobTitle": "Daglig leder"
+        },
+        {
+          "@type": "Person",
+          "name": "Jonas Førde",
+          "jobTitle": "Styreleder"
+        },
+        {
+          "@type": "Person",
+          "name": "John Bjørnsen",
+          "jobTitle": "Finansdirektør"
+        }
+      ]
     },
-    "slogan": "Built around people.",
-    "areaServed": ["NO", "SE", "FI"]
-  }
+    {
+      "@type": "WebSite",
+      "@id": "https://revora.no/#website",
+      "name": "Revora",
+      "alternateName": "Revora AS",
+      "url": "https://revora.no/",
+      "inLanguage": [
+        "nb",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://revora.no/#organization"
+      }
+    }
+  ]
+}
   </script>
 </head>
 <body>
+<a class="skip-link" href="#main"><span class="t-no">Hopp til innhold</span><span class="t-en" lang="en">Skip to content</span></a>
+<header><nav class="site-nav" aria-label="Hovedmeny">
+<a class="nav-logo" href="#top">REVORA</a>
+<div class="nav-right">
+<ul class="nav-links" id="nav-links">
+<li><a href="#about"><span class="t-no">Om oss</span><span class="t-en" lang="en">About</span></a></li>
+<li><a href="#portfolio"><span class="t-no">Portefølje</span><span class="t-en" lang="en">Portfolio</span></a></li>
+<li><a href="#criteria"><span class="t-no">Hva vi ser etter</span><span class="t-en" lang="en">What we look for</span></a></li>
+<li><a href="#people">Team</a></li>
+<li><a href="#contact"><span class="t-no">Kontakt</span><span class="t-en" lang="en">Contact</span></a></li>
+</ul>
+<div class="lang-toggle" role="group" aria-label="Språk / Language"><button type="button" data-set-lang="no" aria-pressed="true" aria-label="Norsk">NO</button><button type="button" data-set-lang="en" aria-pressed="false" aria-label="English">EN</button></div>
+<button type="button" class="nav-burger" aria-expanded="false" aria-controls="nav-links" aria-label="Åpne meny"><span></span><span></span><span></span></button>
+</div></nav></header>
+<main id="main">
 
-  <a class="skip-link" href="#main"><span class="t-no">Hopp til innhold</span><span class="t-en" lang="en">Skip to content</span></a>
+<div class="hero" id="top">
+<img src="img/hero-stey.jpg" alt="Stey Stavanger" width="1920" height="1440" fetchpriority="high" />
+<div class="hero-text">
+<h1><span class="t-no">Vi investerer i&nbsp;hotell i&nbsp;Norge, Sverige og Finland</span><span class="t-en" lang="en">We invest in hotels in Norway, Sweden and Finland</span></h1>
+<div><p><span class="t-no">Teamet har over 30 års erfaring fra hotelldrift og lang bakgrunn fra kapitalmarked, transaksjoner og selskapsbygging.</span><span class="t-en" lang="en">Our team has more than 30 years of experience in hotel operations and a long track record in capital markets, transactions and business building.</span></p>
+<div class="hero-actions"><a class="btn" href="#contact"><span class="t-no">Ta kontakt</span><span class="t-en" lang="en">Get in touch</span></a><a class="text-link" href="#criteria"><span class="t-no">Hva vi ser etter</span><span class="t-en" lang="en">What we look for</span></a></div></div>
+</div>
+</div>
 
-  <!-- ── Navigation ─────────────────────────────────────────── -->
-  <header>
-    <nav class="site-nav" aria-label="Hovedmeny">
-      <a class="nav-logo" href="#top" aria-label="Revora AS">Revora<span>.</span></a>
-      <div class="nav-right">
-        <ul class="nav-links" id="nav-links">
-          <li><a href="#about"><span class="t-no">Om oss</span><span class="t-en" lang="en">About</span></a></li>
-          <li><a href="#criteria"><span class="t-no">Kriterier</span><span class="t-en" lang="en">Criteria</span></a></li>
-          <li><a href="#positions"><span class="t-no">Portefølje</span><span class="t-en" lang="en">Portfolio</span></a></li>
-          <li><a href="#team">Team</a></li>
-          <li><a href="#board"><span class="t-no">Styret</span><span class="t-en" lang="en">Board</span></a></li>
-          <li><a href="#contact" class="nav-cta"><span class="t-no">Kontakt oss</span><span class="t-en" lang="en">Contact us</span></a></li>
-        </ul>
-        <div class="lang-toggle" role="group" aria-label="Språk / Language">
-          <button type="button" data-set-lang="no" aria-pressed="true" lang="nb">NO</button>
-          <button type="button" data-set-lang="en" aria-pressed="false" lang="en">EN</button>
-        </div>
-        <button type="button" class="nav-burger" aria-expanded="false" aria-controls="nav-links" aria-label="Åpne meny">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </nav>
-  </header>
+<section class="sky" id="about">
+<div class="about">
+<div><h2><span class="t-no">Hotelldrift og finans i samme team</span><span class="t-en" lang="en">Hotel operations and finance in one team</span></h2>
+<p><span class="t-no">Revora er grunnlagt av tre partnere. Én har over 30 år bak seg i hotelldrift. To har bakgrunn fra kapitalmarked, M&amp;A og selskapsbygging i flere bransjer.</span><span class="t-en" lang="en">Revora was founded by three partners. One has spent more than 30 years in hotel operations. Two have backgrounds in capital markets, M&amp;A and business building across several industries.</span></p></div>
+<img src="img/stey-kjokken.jpg" alt="Felleskjøkkenet på Stey Stavanger" width="1400" height="788" loading="lazy" />
+</div>
+<div class="principles">
+<div><h3><span class="t-no">Drift</span><span class="t-en" lang="en">Operations</span></h3><p><span class="t-no">Vi kjenner resultatregnskap, bemanning og sesongsvingninger fra innsiden. Det bruker vi når vi vurderer hva et hotell kan tjene og hva eiendommen er verdt.</span><span class="t-en" lang="en">We know hotel P&amp;Ls, staffing and seasonality from the inside. We use that to assess what a hotel can earn and what the property is worth.</span></p></div>
+<div><h3><span class="t-no">Prosess</span><span class="t-en" lang="en">Process</span></h3><p><span class="t-no">Vi vurderer raskt, forhandler direkte og gir tydelige bud. Du får vite hvor saken står underveis.</span><span class="t-en" lang="en">We assess quickly, negotiate directly and make clear offers. You are kept informed along the way.</span></p></div>
+<div><h3><span class="t-no">Konfidensialitet</span><span class="t-en" lang="en">Confidentiality</span></h3><p><span class="t-no">Alle tidlige samtaler er konfidensielle, av hensyn til eier, ansatte og gjester. Vi signerer gjerne NDA før første møte.</span><span class="t-en" lang="en">All early conversations are confidential, out of consideration for owners, staff and guests. We are happy to sign an NDA before the first meeting.</span></p></div>
+</div>
+</section>
 
-  <main id="main">
+<section id="portfolio">
+<div class="split"><h2><span class="t-no">Portefølje</span><span class="t-en" lang="en">Portfolio</span></h2>
+<div><p><span class="t-no">Revora har to investeringer av ulik type. I Stey Nordics er vi medeier i en hotelloperatør. I Scandic Stavanger Forus har vi en eierpost i selve hotelleiendommen.</span><span class="t-en" lang="en">Revora has two investments of different kinds. In Stey Nordics we are a co-owner of a hotel operator. In Scandic Stavanger Forus we hold a stake in the hotel property itself.</span></p></div></div>
 
-  <!-- ── Hero ───────────────────────────────────────────────── -->
-  <section class="hero" id="top">
-    <div class="hero-content">
-      <span class="hero-eyebrow" lang="en">Built around people.</span>
-      <h1>
-        <span class="t-no">Vi kan<br>lønnsom hotelldrift</span>
-        <span class="t-en" lang="en">We know<br>hotel profitability</span>
-      </h1>
-      <div class="hero-rule"></div>
-      <p class="hero-sub">
-        <span class="t-no">Revora AS investerer i hotelleiendom i Norge, Sverige og Finland. Teamet kombinerer
-        30+ år med hotelldrift med lang erfaring fra kapitalmarked, transaksjoner og selskapsbygging —
-        vi forstår eiendommen din, og vi gjennomfører det vi sier.</span>
-        <span class="t-en" lang="en">Revora AS invests in hotel real estate across Norway, Sweden and Finland. Our team
-        combines 30+ years of hands-on hotel operations with deep experience in capital markets,
-        transactions and business building — we understand your property, and we move with certainty.</span>
-      </p>
-      <div class="hero-buttons">
-        <a href="#contact" class="btn-primary"><span class="t-no">Ta kontakt</span><span class="t-en" lang="en">Get in touch</span></a>
-        <a href="#criteria" class="btn-outline"><span class="t-no">Hva vi ser etter</span><span class="t-en" lang="en">What we look for</span></a>
-      </div>
-    </div>
+<article class="holding" id="stey">
+<div class="split holding-head"><div><p class="kind"><span class="t-no">Hotelloperatør</span><span class="t-en" lang="en">Hotel operator</span></p><h3>Stey Nordics</h3></div>
+<div><p><span class="t-no">Revora er medeier i Stey Nordics, en nordisk plattform som driver hotell og leilighetshotell for korte og lange opphold. Plattformen har fem hotell med 832 rom: Stey Stavanger og fire Biz Apartment-hotell i Stockholm. Flere nordiske etableringer er under planlegging.</span><span class="t-en" lang="en">Revora is a co-owner of Stey Nordics, a Nordic platform operating hotels and apartment hotels for short and long stays. The platform has five hotels with 832 rooms: Stey Stavanger and four Biz Apartment hotels in Stockholm. Further Nordic locations are in planning.</span></p><p><a href="stey-nordics.html"><span class="t-no">Mer om Stey Nordics</span><span class="t-en" lang="en">More about Stey Nordics</span></a></p></div></div>
+<ul class="hotels"><li><img src="img/stey-lounge.jpg" alt="Stey Stavanger, lounge" width="1600" height="1200" loading="lazy" />
+<div class="cap"><h3><a href="hoteller/stey-stavanger.html">Stey Stavanger</a></h3><p class="facts">Jåttåvågen, Stavanger<br><span class="t-no">181 rom, åpnet 2026</span><span class="t-en" lang="en">181 rooms, opened 2026</span></p><p><span class="t-no">Det første Stey-hotellet i Europa. Hotellrom og leiligheter, de fleste med eget kjøkken.</span><span class="t-en" lang="en">The first Stey hotel in Europe. Hotel rooms and apartments, most with their own kitchen.</span></p></div></li>
+<li><img src="img/biz-gardet.jpg" alt="Biz Apartment Gärdet, lobby" width="1400" height="933" loading="lazy" />
+<div class="cap"><h3><a href="hoteller/biz-gardet.html">Biz Apartment Gärdet</a></h3><p class="facts">Östermalm, Stockholm<br><span class="t-no">175 rom, åpnet 2010</span><span class="t-en" lang="en">175 rooms, opened 2010</span></p><p><span class="t-no">Det første Biz Apartment-hotellet, nær Djurgården.</span><span class="t-en" lang="en">The first Biz Apartment hotel, close to Djurgården.</span></p></div></li>
+<li><img src="img/biz-hammarby.jpg" alt="Biz Apartment Hammarby Sjöstad, restaurant" width="1360" height="907" loading="lazy" />
+<div class="cap"><h3><a href="hoteller/biz-hammarby-sjostad.html">Biz Apartment Hammarby Sjöstad</a></h3><p class="facts">Hammarby Sjöstad, Stockholm<br><span class="t-no">168 rom, åpnet 2017</span><span class="t-en" lang="en">168 rooms, opened 2017</span></p><p><span class="t-no">Ved vannet, i gangavstand til Södermalm. Restauranten Copper Club holder til i hotellet.</span><span class="t-en" lang="en">By the water, within walking distance of Södermalm. The restaurant Copper Club is in the hotel.</span></p></div></li>
+<li><img src="img/biz-bromma.jpg" alt="Biz Apartment Bromma, lobby" width="1400" height="788" loading="lazy" />
+<div class="cap"><h3><a href="hoteller/biz-bromma.html">Biz Apartment Bromma</a></h3><p class="facts">Bromma, Stockholm<br><span class="t-no">177 rom, åpnet 2021</span><span class="t-en" lang="en">177 rooms, opened 2021</span></p><p><span class="t-no">Ved Bromma flyplass og kjøpesenteret Bromma Blocks.</span><span class="t-en" lang="en">Next to Bromma Airport and the Bromma Blocks shopping centre.</span></p></div></li>
+<li><img src="img/biz-solna-rom.jpg" alt="Biz Apartment Solna, rom" width="1200" height="800" loading="lazy" />
+<div class="cap"><h3><a href="hoteller/biz-solna.html">Biz Apartment Solna</a></h3><p class="facts">Solna<br><span class="t-no">131 rom, åpnet 2016</span><span class="t-en" lang="en">131 rooms, opened 2016</span></p><p><span class="t-no">Nær Karolinska Institutet og Arenastaden.</span><span class="t-en" lang="en">Close to Karolinska Institutet and Arenastaden.</span></p></div></li>
+</ul>
+</article>
+</section>
 
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <div class="hero-stat-value">30+</div>
-        <div class="hero-stat-label"><span class="t-no">År i nordisk hotelldrift</span><span class="t-en" lang="en">Years in Nordic hotel operations</span></div>
-      </div>
-      <div class="hero-stat">
-        <div class="hero-stat-value">NO · SE · FI</div>
-        <div class="hero-stat-label"><span class="t-no">Markeder</span><span class="t-en" lang="en">Markets</span></div>
-      </div>
-      <div class="hero-stat">
-        <div class="hero-stat-value">832</div>
-        <div class="hero-stat-label"><span class="t-no">Rom i Stey Nordics</span><span class="t-en" lang="en">Keys in Stey Nordics</span></div>
-      </div>
-    </div>
-  </section>
+<section class="sky" id="forus">
+<article class="property">
+<img src="img/hotell/scandic-stavanger-forus-02.jpg" alt="Scandic Stavanger Forus, fasade" width="1500" height="998" loading="lazy" />
+<div><p class="kind"><span class="t-no">Hotelleiendom</span><span class="t-en" lang="en">Hotel property</span></p><h3>Scandic Stavanger Forus</h3>
+<p><span class="t-no">Revora har en eierpost i hotelleiendommen gjennom Forus Holdco. Hotellet drives av Scandic.</span><span class="t-en" lang="en">Revora holds a stake in the hotel property through Forus Holdco. The hotel is operated by Scandic.</span></p>
+<p><span class="t-no">Konferansehotellet ligger midt på Forus, et av Norges største næringsområder. Det åpnet i 2011 og har 258 rom, 19 møterom og plass til 600 konferansegjester.</span><span class="t-en" lang="en">The conference hotel is in the middle of Forus, one of Norway’s largest business districts. It opened in 2011 and has 258 rooms, 19 meeting rooms and space for 600 delegates.</span></p><p><a href="hoteller/scandic-stavanger-forus.html"><span class="t-no">Mer om hotellet</span><span class="t-en" lang="en">More about the hotel</span></a></p></div>
+</article>
+<p class="note"><span class="t-no">Nøkkeltall for porteføljen per november 2026, basert på selskapenes offentlige informasjon.</span><span class="t-en" lang="en">Portfolio key figures as of November 2026, based on the companies’ public information.</span></p>
+</section>
 
-  <!-- ── About ──────────────────────────────────────────────── -->
-  <section id="about" class="bg-off">
-    <div class="about-grid">
-      <div>
-        <h2 class="section-title">
-          <span class="t-no">Hotellkunnskap.<br>Finansiell gjennomføring.</span>
-          <span class="t-en" lang="en">Hotel knowledge.<br>Financial execution.</span>
-        </h2>
-        <div class="section-rule"></div>
-        <p class="about-lead">
-          <span class="t-no">Revora AS er grunnlagt av tre partnere med utfyllende kompetanse: én med 30+ år
-          i hotelldrift, og to med bakgrunn fra kapitalmarked, M&amp;A og selskapsbygging på tvers av bransjer.</span>
-          <span class="t-en" lang="en">Revora AS was founded by three partners who bring complementary strengths:
-          one with 30+ years running hotels, two with backgrounds in capital markets,
-          M&amp;A, and business building across industries.</span>
-        </p>
-        <p class="about-body">
-          <span class="t-no">Vi beveger oss raskt, forhandler direkte og behandler alle samtaler konfidensielt.</span>
-          <span class="t-en" lang="en">We move quickly, deal directly, and keep all
-          conversations confidential.</span>
-        </p>
-      </div>
+<section class="navy" id="criteria">
+<div class="split"><h2><span class="t-no">Hva vi ser etter</span><span class="t-en" lang="en">What we look for</span></h2>
+<div><p><span class="t-no">Vi investerer i hotelleiendom der driftskunnskap gjør en forskjell. Eiendommen trenger ikke å oppfylle alle kriteriene. Eiere, meglere og rådgivere kan sende informasjon til</span><span class="t-en" lang="en">We invest in hotel real estate where operational know-how makes a difference. A property does not have to meet every criterion. Owners, brokers and advisors can send information to</span> <a href="mailto:post@revora.no">post@revora.no</a>.</p></div></div>
+<dl class="criteria"><div><dt><span class="t-no">Geografi</span><span class="t-en" lang="en">Geography</span></dt><dd><span class="t-no">Norge, Sverige og Finland. Storbyer, regionsentre, flyplasser og destinasjoner med etablert etterspørsel.</span><span class="t-en" lang="en">Norway, Sweden and Finland. Major cities, regional hubs, airports and destinations with established demand.</span></dd></div>
+<div><dt><span class="t-no">Hotelltyper</span><span class="t-en" lang="en">Hotel types</span></dt><dd><span class="t-no">Byhotell og flyplasshotell, leilighetshotell og langtidsopphold, historiske hotell og destinasjonshotell.</span><span class="t-en" lang="en">City and airport hotels, apartment hotels and extended stay, heritage and destination hotels.</span></dd></div>
+<div><dt><span class="t-no">Hva vi kjøper</span><span class="t-en" lang="en">What we acquire</span></dt><dd><span class="t-no">Eiendom, drift eller begge deler. Enkelthotell og porteføljer. Hele selskaper, majoritets- og minoritetsposter.</span><span class="t-en" lang="en">Property, operations or both. Single assets and portfolios. Whole companies, majority and minority stakes.</span></dd></div>
+<div><dt><span class="t-no">Strukturer</span><span class="t-en" lang="en">Structures</span></dt><dd><span class="t-no">Direkte kjøp, sale-and-leaseback, deling i eiendom og drift (PropCo/OpCo), joint venture med operatør og omsetningsbaserte leieavtaler.</span><span class="t-en" lang="en">Direct acquisition, sale-and-leaseback, property/operations split (PropCo/OpCo), joint ventures with operators and revenue-based leases.</span></dd></div>
+<div><dt><span class="t-no">Verdiskaping</span><span class="t-en" lang="en">Value creation</span></dt><dd><span class="t-no">Bedre bruk av areal, ny rommiks, nytt konsept, mer effektiv drift eller bytte av operatør.</span><span class="t-en" lang="en">Better use of space, a new room mix, a new concept, more efficient operations or a change of operator.</span></dd></div>
+<div><dt><span class="t-no">Typiske situasjoner</span><span class="t-en" lang="en">Typical situations</span></dt><dd><span class="t-no">Generasjonsskifte i familieeide hotell, eiere som vil frigjøre kapital og hotell som trenger reposisjonering.</span><span class="t-en" lang="en">Succession in family-owned hotels, owners looking to release capital and hotels in need of repositioning.</span></dd></div>
+</dl>
+</section>
 
-      <div class="about-cards">
-        <div class="card">
-          <h3 class="card-title"><span class="t-no">Dyp driftskompetanse</span><span class="t-en" lang="en">Deep operational knowledge</span></h3>
-          <p class="card-body">
-            <span class="t-no">Teamet forstår resultatregnskap, bemanning, sesong og hva som får et hotell til å fungere
-            i hverdagen — ikke bare hvordan det ser ut i et regneark.</span>
-            <span class="t-en" lang="en">The team understands P&amp;L, staffing, seasonality, and what makes a hotel
-            work day to day — not just what it looks like on a spreadsheet.</span>
-          </p>
-        </div>
-        <div class="card">
-          <h3 class="card-title"><span class="t-no">Enkel prosess</span><span class="t-en" lang="en">Straightforward process</span></h3>
-          <p class="card-body">
-            <span class="t-no">Ingen unødvendig kompleksitet. Vi vurderer raskt, gir tydelige bud og gjennomfører.
-            Du vet alltid hvor du står.</span>
-            <span class="t-en" lang="en">No unnecessary complexity. We assess quickly, make clear offers, and
-            execute with certainty. You will always know where you stand.</span>
-          </p>
-        </div>
-        <div class="card">
-          <h3 class="card-title"><span class="t-no">Diskresjon som standard</span><span class="t-en" lang="en">Discretion as standard</span></h3>
-          <p class="card-body">
-            <span class="t-no">Tidlige samtaler holdes fullt konfidensielle. En salgsprosess krever varsom håndtering —
-            for deg, de ansatte og gjestene. Vi signerer gjerne NDA før første møte.</span>
-            <span class="t-en" lang="en">Early-stage conversations are kept fully confidential. A sale process requires
-            careful handling — for you, your staff, and your guests. We are happy to sign an NDA before the first meeting.</span>
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="people">
+<h2>Team</h2>
+<img class="team-photo" src="img/team-gruppe.jpg" alt="Fra venstre: Jonas Førde, John Bjørnsen og Svein Arild Steen-Mevold" width="2000" height="1341" loading="lazy" />
+<div class="founders"><article><img src="img/team-sam.jpg" alt="Svein Arild Steen-Mevold" width="160" height="160" loading="lazy" />
+<h3>Svein Arild Steen-Mevold</h3><p class="role"><span class="t-no">Daglig leder og medgründer</span><span class="t-en" lang="en">CEO and co-founder</span></p><p class="bio"><span class="t-no">Over 30 år i nordisk hotelldrift. Startet som kokk og har vært hotelldirektør, regiondirektør og landsjef, før han etablerte og drev eget drifts- og eiendomsselskap for hotell. Styreleder i Stey Nordics AS og Winn Hotel Group AB. Har ledet rekonfigureringer som har gitt 50–100&nbsp;%+ høyere leie og 2–3x høyere eiendomsverdi.</span><span class="t-en" lang="en">More than 30 years in Nordic hotel operations. Started as a chef and has been hotel manager, regional director and country manager, before founding and running his own hotel operating and property company. Chairman of Stey Nordics AS and Winn Hotel Group AB. Has led reconfigurations that increased rent by 50–100%+ and property value 2–3x.</span></p>
+<a href="tel:+4795179390">+47 951 79 390</a><a href="mailto:sam@revora.no">sam@revora.no</a></article>
+<article><img src="img/team-jf.jpg" alt="Jonas Førde" width="160" height="160" loading="lazy" />
+<h3>Jonas Førde</h3><p class="role"><span class="t-no">Styreleder og medgründer</span><span class="t-en" lang="en">Chairman and co-founder</span></p><p class="bio"><span class="t-no">Ni år som partner i Pioneer Investor, med erfaring fra flere bransjer, blant annet reiseliv. Tidligere aksjesalg i First Securities, renter og aksjer i ABG Sundal Collier og M&amp;A i mobilsektoren. BSc Economics &amp; Finance fra Heriot-Watt.</span><span class="t-en" lang="en">Nine years as partner at Pioneer Investor, with experience from several industries, including travel. Previously equity sales at First Securities, fixed income and equities at ABG Sundal Collier and M&amp;A in the mobile sector. BSc Economics &amp; Finance from Heriot-Watt.</span></p>
+<a href="tel:+4740473453">+47 40 47 34 53</a><a href="mailto:jonas@revora.no">jonas@revora.no</a></article>
+<article><img src="img/team-jb.jpg" alt="John Bjørnsen" width="160" height="160" loading="lazy" />
+<h3>John Bjørnsen</h3><p class="role"><span class="t-no">Finansdirektør og medgründer</span><span class="t-en" lang="en">CFO and co-founder</span></p><p class="bio"><span class="t-no">Ni år som partner i Pioneer Investor, der han bygget og restrukturerte selskaper innen blant annet reiseliv og forbrukertjenester. Tidligere partner i Debt Capital Markets i Pareto Securities og operatør i Marinejegerkommandoen. Sivilingeniør i industriell økonomi fra NTNU.</span><span class="t-en" lang="en">Nine years as partner at Pioneer Investor, building and restructuring companies in sectors including travel and consumer services. Previously partner in debt capital markets at Pareto Securities and operator in the Norwegian Naval Special Forces. MSc Industrial Economics from NTNU.</span></p>
+<a href="tel:+4792409060">+47 92 40 90 60</a><a href="mailto:john@revora.no">john@revora.no</a></article>
+</div>
+<div class="team-row"><img src="img/team-svein-arild.jpg" alt="Svein Arild Steen-Mevold i samtale" width="1200" height="820" loading="lazy" /><img src="img/team-samtale.jpg" alt="Svein Arild Steen-Mevold, Jonas Førde og John Bjørnsen i samtale" width="1500" height="992" loading="lazy" /><img src="img/team-dialog.jpg" alt="Partnerne i Revora i samtale" width="1200" height="820" loading="lazy" /></div>
+<h3 class="board-head" id="board"><span class="t-no">Styret</span><span class="t-en" lang="en">Board of directors</span></h3>
+<ul class="board"><li><img src="img/team-jf.jpg" alt="Jonas Førde" width="72" height="72" loading="lazy" /><span><strong>Jonas Førde</strong><span class="role"><span class="t-no">Styreleder</span><span class="t-en" lang="en">Chairman</span></span></span></li>
+<li><img src="img/board-mu.jpg" alt="Martin Ulrichsen" width="72" height="72" loading="lazy" /><span><strong>Martin Ulrichsen</strong><span class="role"><span class="t-no">Styremedlem</span><span class="t-en" lang="en">Board member</span></span></span></li>
+<li><img src="img/board-ane.jpg" alt="Ane Nordahl Carlsen" width="72" height="72" loading="lazy" /><span><strong>Ane Nordahl Carlsen</strong><span class="role"><span class="t-no">Styremedlem</span><span class="t-en" lang="en">Board member</span></span></span></li>
+<li><img src="img/board-ha.jpg" alt="Henrik Arnesen" width="72" height="72" loading="lazy" /><span><strong>Henrik Arnesen</strong><span class="role"><span class="t-no">Styremedlem</span><span class="t-en" lang="en">Board member</span></span></span></li>
+</ul>
+<p class="note"><span class="t-no">Revisor</span><span class="t-en" lang="en">Auditor</span>: BHL AS</p>
+</section>
 
-  <!-- ── Investment criteria ────────────────────────────────── -->
-  <section id="criteria" class="bg-white">
-    <div class="section-intro">
-      <h2 class="section-title">
-        <span class="t-no">Hva vi ser etter</span>
-        <span class="t-en" lang="en">What we look for</span>
-      </h2>
-      <div class="section-rule"></div>
-      <p>
-        <span class="t-no">Vi investerer i hotelleiendom der driftskunnskap gjør en forskjell. Passer eiendommen din
-        helt eller delvis med kriteriene under, vil vi gjerne høre fra deg — direkte eller via megler.</span>
-        <span class="t-en" lang="en">We invest in hotel real estate where operational know-how makes a difference. If your
-        property fits all or part of the criteria below, we would like to hear from you — directly or through your advisor.</span>
-      </p>
-    </div>
-
-    <div class="criteria-grid">
-      <div class="card">
-        <h3 class="card-title"><span class="t-no">Geografi</span><span class="t-en" lang="en">Geography</span></h3>
-        <ul class="criteria-list">
-          <li><span class="t-no">Norge, Sverige og Finland</span><span class="t-en" lang="en">Norway, Sweden and Finland</span></li>
-          <li><span class="t-no">Storbyer, regionsentre og flyplasser</span><span class="t-en" lang="en">Major cities, regional hubs and airports</span></li>
-          <li><span class="t-no">Destinasjoner med etablert etterspørsel</span><span class="t-en" lang="en">Destinations with established demand</span></li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3 class="card-title"><span class="t-no">Hotelltyper</span><span class="t-en" lang="en">Hotel types</span></h3>
-        <ul class="criteria-list">
-          <li><span class="t-no">Byhotell og flyplasshotell</span><span class="t-en" lang="en">City and airport hotels</span></li>
-          <li><span class="t-no">Leilighetshotell og langtidsopphold</span><span class="t-en" lang="en">Apartment hotels and extended stay</span></li>
-          <li><span class="t-no">Historiske hotell og destinasjonshotell</span><span class="t-en" lang="en">Heritage and destination hotels</span></li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3 class="card-title"><span class="t-no">Hva vi kjøper</span><span class="t-en" lang="en">What we acquire</span></h3>
-        <ul class="criteria-list">
-          <li><span class="t-no">Eiendom, drift — eller begge</span><span class="t-en" lang="en">Property, operations — or both</span></li>
-          <li><span class="t-no">Hele selskaper, majoritets- og minoritetsposter</span><span class="t-en" lang="en">Whole companies, majority and minority stakes</span></li>
-          <li><span class="t-no">Enkelthotell og porteføljer</span><span class="t-en" lang="en">Single assets and portfolios</span></li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3 class="card-title"><span class="t-no">Strukturer</span><span class="t-en" lang="en">Structures</span></h3>
-        <ul class="criteria-list">
-          <li><span class="t-no">Direkte kjøp og sale-and-leaseback</span><span class="t-en" lang="en">Direct acquisition and sale-and-leaseback</span></li>
-          <li><span class="t-no">Deling i eiendom og drift (PropCo/OpCo)</span><span class="t-en" lang="en">Property/operations split (PropCo/OpCo)</span></li>
-          <li><span class="t-no">Joint venture med operatør</span><span class="t-en" lang="en">Joint ventures with operators</span></li>
-          <li><span class="t-no">Omsetningsbaserte leieavtaler</span><span class="t-en" lang="en">Revenue-based leases</span></li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3 class="card-title"><span class="t-no">Verdiskaping</span><span class="t-en" lang="en">Value creation</span></h3>
-        <ul class="criteria-list">
-          <li><span class="t-no">Rekonfigurering av hotell: areal, rommiks og konsept</span><span class="t-en" lang="en">Hotel reconfiguration: space, room mix and concept</span></li>
-          <li><span class="t-no">Optimalisering av operasjonelle prosesser</span><span class="t-en" lang="en">Optimisation of operational processes</span></li>
-          <li><span class="t-no">Reposisjonering og rett operatør</span><span class="t-en" lang="en">Repositioning and the right operator</span></li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3 class="card-title"><span class="t-no">Typiske situasjoner</span><span class="t-en" lang="en">Typical situations</span></h3>
-        <ul class="criteria-list">
-          <li><span class="t-no">Generasjonsskifte i familieeide hotell</span><span class="t-en" lang="en">Succession in family-owned hotels</span></li>
-          <li><span class="t-no">Eiere som vil frigjøre kapital</span><span class="t-en" lang="en">Owners looking to release capital</span></li>
-          <li><span class="t-no">Hotell med behov for reposisjonering</span><span class="t-en" lang="en">Hotels in need of repositioning</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <p class="criteria-note">
-      <span class="t-no">Ser du en mulighet som ikke passer helt inn? Ta kontakt likevel —
-      <a href="mailto:post@revora.no">post@revora.no</a>. Meglere og rådgivere er velkomne til å sende teaser.</span>
-      <span class="t-en" lang="en">Have an opportunity that does not quite fit? Get in touch anyway —
-      <a href="mailto:post@revora.no">post@revora.no</a>. Brokers and advisors are welcome to send teasers.</span>
-    </p>
-  </section>
-
-  <!-- ── Positions ──────────────────────────────────────────── -->
-  <section id="positions" class="bg-off">
-    <div class="section-intro">
-      <h2 class="section-title">
-        <span class="t-no">Minoritetsposisjoner</span>
-        <span class="t-en" lang="en">Minority positions</span>
-      </h2>
-      <div class="section-rule"></div>
-      <p>
-        <span class="t-no">Revora eier minoritetsposter i selskaper innen nordisk hotelldrift og hotelleiendom.</span>
-        <span class="t-en" lang="en">Revora holds minority stakes in companies within Nordic hotel operations and hotel real estate.</span>
-      </p>
-    </div>
-
-    <div class="positions">
-
-      <!-- Stey Nordics -->
-      <article class="position">
-        <div class="position-media">
-          <!-- Bilde: Stey Stavanger (kilde: stey.com) -->
-          <img data-optional hidden src="img/stey-stavanger.jpg" alt="Stey Stavanger, Jåttåvågen" loading="lazy" decoding="async" width="800" height="1067" />
-          <div class="stake">
-            <div class="stake-value">25 %</div>
-            <div class="stake-label"><span class="t-no">Eierandel</span><span class="t-en" lang="en">Ownership</span></div>
-          </div>
-        </div>
-        <div class="position-body">
-          <div class="position-tag"><span class="t-no">Hotelldrift · Sverige og Norge</span><span class="t-en" lang="en">Hotel operations · Sweden and Norway</span></div>
-          <h3 class="position-name">Stey Nordics AS</h3>
-          <p class="position-desc">
-            <span class="t-no">Nordisk plattform for leilighetshotell og hotell for både korte og lange opphold. Stey Global
-            eier 50 % av selskapet. Driver Biz Apartment i Stockholm og Stey Stavanger,
-            Europas første Stey-hotell, som åpnet i august 2026. Flere nordiske etableringer er under planlegging.</span>
-            <span class="t-en" lang="en">Nordic platform for apartment hotels and hotels serving both short and long stays. Stey Global
-            owns 50% of the company. Operates Biz Apartment in Stockholm and Stey Stavanger,
-            the first Stey hotel in Europe, which opened in August 2026. Further Nordic locations are in planning.</span>
-          </p>
-          <div class="facts">
-            <div class="fact"><div class="fact-value">5</div><div class="fact-label"><span class="t-no">Hotell</span><span class="t-en" lang="en">Hotels</span></div></div>
-            <div class="fact"><div class="fact-value">832</div><div class="fact-label"><span class="t-no">Rom</span><span class="t-en" lang="en">Keys</span></div></div>
-            <div class="fact"><div class="fact-value">2</div><div class="fact-label"><span class="t-no">Byregioner</span><span class="t-en" lang="en">City regions</span></div></div>
-            <div class="fact"><div class="fact-value">2010</div><div class="fact-label"><span class="t-no">Første hotell</span><span class="t-en" lang="en">First hotel</span></div></div>
-          </div>
-          <table class="hotel-table">
-            <caption><span class="t-no">Hotell</span><span class="t-en" lang="en">Hotels</span></caption>
-            <thead>
-              <tr>
-                <th scope="col"><span class="t-no">Hotell</span><span class="t-en" lang="en">Hotel</span></th>
-                <th scope="col"><span class="t-no">Sted</span><span class="t-en" lang="en">Location</span></th>
-                <th scope="col"><span class="t-no">Åpnet</span><span class="t-en" lang="en">Opened</span></th>
-                <th scope="col" class="num"><span class="t-no">Rom</span><span class="t-en" lang="en">Keys</span></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td>Biz Apartment Gärdet</td><td>Stockholm</td><td>2010</td><td class="num">175</td></tr>
-              <tr><td>Biz Apartment Solna</td><td>Solna</td><td>2016</td><td class="num">131</td></tr>
-              <tr><td>Biz Apartment Hammarby Sjöstad</td><td>Stockholm</td><td>2017</td><td class="num">168</td></tr>
-              <tr><td>Biz Apartment Bromma</td><td>Stockholm</td><td>2021</td><td class="num">177</td></tr>
-              <tr><td>Stey Stavanger</td><td>Stavanger</td><td>2026</td><td class="num">181</td></tr>
-            </tbody>
-            <tfoot>
-              <tr><td colspan="3"><span class="t-no">Totalt</span><span class="t-en" lang="en">Total</span></td><td class="num">832</td></tr>
-            </tfoot>
-          </table>
-        </div>
-      </article>
-
-      <!-- Forus Holdco — Scandic Stavanger Forus -->
-      <article class="position">
-        <div class="position-media">
-          <!-- Bilde: Scandic Stavanger Forus (kilde: scandichotels.com) -->
-          <img data-optional hidden src="img/forus.jpg" alt="Scandic Stavanger Forus" loading="lazy" decoding="async" width="800" height="496" />
-          <div class="stake">
-            <div class="stake-value">5,77 %</div>
-            <div class="stake-label"><span class="t-no">Eierandel</span><span class="t-en" lang="en">Ownership</span></div>
-          </div>
-        </div>
-        <div class="position-body">
-          <div class="position-tag"><span class="t-no">Hotelleiendom · Stavanger</span><span class="t-en" lang="en">Hotel real estate · Stavanger</span></div>
-          <h3 class="position-name">Forus Holdco AS</h3>
-          <p class="position-desc">
-            <span class="t-no">Eier hotelleiendommen Scandic Stavanger Forus i Bjødnabeen 2 — et konferansehotell midt i
-            Forus, et av Norges største næringsområder. Hotellet åpnet i 2011 og drives av Scandic.</span>
-            <span class="t-en" lang="en">Owns the hotel property Scandic Stavanger Forus at Bjødnabeen 2 — a conference hotel in the heart
-            of Forus, one of Norway's largest business districts. The hotel opened in 2011 and is operated by Scandic.</span>
-          </p>
-          <div class="facts">
-            <div class="fact"><div class="fact-value">258</div><div class="fact-label"><span class="t-no">Rom</span><span class="t-en" lang="en">Keys</span></div></div>
-            <div class="fact"><div class="fact-value">19</div><div class="fact-label"><span class="t-no">Møterom</span><span class="t-en" lang="en">Meeting rooms</span></div></div>
-            <div class="fact"><div class="fact-value">600</div><div class="fact-label"><span class="t-no">Konferansegjester</span><span class="t-en" lang="en">Conference capacity</span></div></div>
-            <div class="fact"><div class="fact-value">2011</div><div class="fact-label"><span class="t-no">Åpnet</span><span class="t-en" lang="en">Opened</span></div></div>
-            <div class="fact"><div class="fact-value">Scandic</div><div class="fact-label"><span class="t-no">Operatør</span><span class="t-en" lang="en">Operator</span></div></div>
-          </div>
-        </div>
-      </article>
-
-    </div>
-    <p class="source-note">
-      <span class="t-no">Nøkkeltall per november 2026, basert på selskapenes offentlige informasjon.</span>
-      <span class="t-en" lang="en">Key figures as of November 2026, based on the companies' public information.</span>
-    </p>
-  </section>
-
-  <!-- ── Team ───────────────────────────────────────────────── -->
-  <section id="team" class="bg-white">
-    <div class="section-intro">
-      <h2 class="section-title">
-        <span class="t-no">Tre gründere.<br>Ett utfyllende team.</span>
-        <span class="t-en" lang="en">Three founders.<br>One complementary team.</span>
-      </h2>
-      <div class="section-rule"></div>
-      <p>
-        <span class="t-no">Revora er bygget rundt mennesker med riktig kombinasjon av kompetanse — dyp hotelldrift på
-        den ene siden, og solid finans- og forretningserfaring på den andre. Når du tar kontakt, snakker du direkte med en gründer.</span>
-        <span class="t-en" lang="en">Revora is built around people with the right combination of skills — deep hotel
-        operations on one side, and rigorous financial and business experience on the other.
-        When you contact us, you speak directly with a founder.</span>
-      </p>
-    </div>
-
-    <div class="people-grid">
-      <div class="person">
-        <div class="photo-wrap has-photo">
-          <img class="photo" src="img/team-sam.jpg" alt="Svein Arild Steen-Mevold" width="169" height="169" decoding="async" />
-        </div>
-        <h3 class="person-name">Svein Arild Steen-Mevold</h3>
-        <div class="person-title"><span class="t-no">Daglig leder og medgründer</span><span class="t-en" lang="en">CEO &amp; Co-founder</span></div>
-        <div class="person-divider"></div>
-        <p class="person-bio">
-          <span class="t-no">30+ år i nordisk hotelldrift. Startet som kokk og gikk videre som hotelldirektør, regiondirektør
-          og landsjef, før han etablerte og drev eget drifts- og eiendomsselskap for hotell. I dag styreleder i Stey Nordics AS
-          og Winn Hotel Group AB. Har ledet rekonfigureringer som har gitt 50–100 %+ leieøkning
-          og 2–3x økning i eiendomsverdi.</span>
-          <span class="t-en" lang="en">30+ years in Nordic hotel operations. Started as a chef and progressed through
-          hotel manager, regional director, and country manager before founding and running his own hotel operator and
-          property company. Currently serves as Chairman of Stey Nordics AS and Winn Hotel Group AB. Has led
-          reconfigurations delivering 50–100%+ rent uplifts and 2–3x property value growth.</span>
-        </p>
-        <p class="person-contact">
-          <a href="tel:+4795179390">+47 951 79 390</a>
-          <a href="mailto:sam@revora.no">sam@revora.no</a>
-        </p>
-      </div>
-
-      <div class="person">
-        <div class="photo-wrap has-photo">
-          <img class="photo" src="img/team-jf.jpg" alt="Jonas Førde" width="263" height="254" decoding="async" />
-        </div>
-        <h3 class="person-name">Jonas Førde</h3>
-        <div class="person-title"><span class="t-no">Styreleder og medgründer</span><span class="t-en" lang="en">Chairman &amp; Co-founder</span></div>
-        <div class="person-divider"></div>
-        <p class="person-bio">
-          <span class="t-no">BSc Economics &amp; Finance (Heriot-Watt). Karriere fra aksjesalg i First Securities, rente
-          og aksjer i ABG Sundal Collier, M&amp;A i mobilsektoren og ni år som partner i Pioneer Investor —
-          med erfaring fra flere bransjer, blant annet reiseliv.</span>
-          <span class="t-en" lang="en">BSc Economics &amp; Finance (Heriot-Watt). Career spanning equity sales at First
-          Securities, fixed income and equities at ABG Sundal Collier, M&amp;A in the mobile sector, and
-          9 years as partner at Pioneer Investor — with exposure across industries including travel.</span>
-        </p>
-        <p class="person-contact">
-          <a href="tel:+4740473453">+47 40 47 34 53</a>
-          <a href="mailto:jonas@revora.no">jonas@revora.no</a>
-        </p>
-      </div>
-
-      <div class="person">
-        <div class="photo-wrap has-photo">
-          <img class="photo" src="img/team-jb.jpg" alt="John Bjørnsen" width="263" height="249" decoding="async" />
-        </div>
-        <h3 class="person-name">John Bjørnsen</h3>
-        <div class="person-title"><span class="t-no">Finansdirektør (CFO) og medgründer</span><span class="t-en" lang="en">CFO &amp; Co-founder</span></div>
-        <div class="person-divider"></div>
-        <p class="person-bio">
-          <span class="t-no">Sivilingeniør i industriell økonomi (NTNU). Tidligere operatør i Marinejegerkommandoen.
-          Tidligere partner i Debt Capital Markets i Pareto Securities, deretter ni år som partner
-          i Pioneer Investor —
-          med bygging og restrukturering av selskaper innen blant annet reiseliv og forbrukertjenester.</span>
-          <span class="t-en" lang="en">MSc Industrial Economics (NTNU). Former Norwegian Naval Special Forces operator.
-          Former partner in debt capital markets at Pareto Securities, then 9 years as partner
-          at Pioneer Investor —
-          building and restructuring businesses across sectors including travel and consumer services.</span>
-        </p>
-        <p class="person-contact">
-          <a href="tel:+4792409060">+47 92 40 90 60</a>
-          <a href="mailto:john@revora.no">john@revora.no</a>
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Board ──────────────────────────────────────────────── -->
-  <section id="board" class="bg-off">
-    <div class="section-intro">
-      <h2 class="section-title">
-        <span class="t-no">Styret</span>
-        <span class="t-en" lang="en">Board of Directors</span>
-      </h2>
-      <div class="section-rule"></div>
-    </div>
-
-    <div class="people-grid board">
-      <!-- Portretter i img/: team-jf.jpg, board-mu.jpg, board-ane.jpg, board-ha.jpg -->
-      <div class="person">
-        <div class="photo-wrap">
-          <img class="photo" data-optional hidden src="img/team-jf.jpg" alt="Jonas Førde" width="263" height="254" decoding="async" />
-          <div class="monogram" aria-hidden="true">JF</div>
-        </div>
-        <h3 class="person-name">Jonas Førde</h3>
-        <div class="person-title"><span class="t-no">Styreleder</span><span class="t-en" lang="en">Chairman</span></div>
-      </div>
-      <div class="person">
-        <div class="photo-wrap">
-          <img class="photo" data-optional hidden src="img/board-mu.jpg" width="480" height="480" alt="Martin Ulrichsen" decoding="async" />
-          <div class="monogram" aria-hidden="true">MU</div>
-        </div>
-        <h3 class="person-name">Martin Ulrichsen</h3>
-        <div class="person-title"><span class="t-no">Styremedlem</span><span class="t-en" lang="en">Board member</span></div>
-      </div>
-      <div class="person">
-        <div class="photo-wrap">
-          <img class="photo" data-optional hidden src="img/board-ane.jpg" width="480" height="480" alt="Ane Nordahl Carlsen" decoding="async" />
-          <div class="monogram" aria-hidden="true">AC</div>
-        </div>
-        <h3 class="person-name">Ane Nordahl Carlsen</h3>
-        <div class="person-title"><span class="t-no">Styremedlem</span><span class="t-en" lang="en">Board member</span></div>
-      </div>
-      <div class="person">
-        <div class="photo-wrap">
-          <img class="photo" data-optional hidden src="img/board-ha.jpg" width="480" height="480" alt="Henrik Arnesen" decoding="async" />
-          <div class="monogram" aria-hidden="true">HA</div>
-        </div>
-        <h3 class="person-name">Henrik Arnesen</h3>
-        <div class="person-title"><span class="t-no">Styremedlem</span><span class="t-en" lang="en">Board member</span></div>
-      </div>
-    </div>
-
-    <p class="auditor"><strong><span class="t-no">Revisor:</span><span class="t-en" lang="en">Auditor:</span></strong> BHL AS</p>
-  </section>
-
-  <!-- ── Contact ────────────────────────────────────────────── -->
-  <section id="contact">
-    <div class="contact-inner">
-      <h2 class="contact-lead">
-        <span class="t-no">Vurderer du å selge<br>hotellet ditt?</span>
-        <span class="t-en" lang="en">Considering selling<br>your hotel?</span>
-      </h2>
-      <div class="section-rule"></div>
-      <p class="contact-sub">
-        <span class="t-no">Enten du er i en aktiv salgsprosess eller bare er nysgjerrig på hva eiendommen kan være verdt
-        for en kjøper som oss — vi tar gjerne en direkte og uforpliktende samtale. Alle henvendelser behandles strengt konfidensielt.</span>
-        <span class="t-en" lang="en">Whether you are actively exploring a sale or simply curious about what your
-        property might be worth to a buyer like us — we welcome a direct, no-obligation
-        conversation. All enquiries are treated in strict confidence.</span>
-      </p>
-      <div class="hero-buttons">
-        <a href="mailto:post@revora.no" class="btn-primary"><span class="t-no">Send e-post</span><span class="t-en" lang="en">Send an email</span></a>
-      </div>
-
-      <address class="contact-details">
-        <div>
-          <div class="contact-item-label"><span class="t-no">E-post</span><span class="t-en" lang="en">Email</span></div>
-          <div class="contact-item-value"><a href="mailto:post@revora.no">post@revora.no</a></div>
-        </div>
-        <div>
-          <div class="contact-item-label"><span class="t-no">Adresse</span><span class="t-en" lang="en">Address</span></div>
-          <div class="contact-item-value">Bygdøy Allé 2, 0257 Oslo</div>
-        </div>
-        <div>
-          <div class="contact-item-label"><span class="t-no">Org.nr.</span><span class="t-en" lang="en">Org. number</span></div>
-          <div class="contact-item-value">937 241 860</div>
-        </div>
-      </address>
-    </div>
-  </section>
-
-  </main>
-
-  <!-- ── Footer ─────────────────────────────────────────────── -->
-  <footer>
-    <span class="footer-logo">Revora AS</span>
-    <ul class="footer-nav">
-      <li><a href="#about"><span class="t-no">Om oss</span><span class="t-en" lang="en">About</span></a></li>
-      <li><a href="#criteria"><span class="t-no">Kriterier</span><span class="t-en" lang="en">Criteria</span></a></li>
-      <li><a href="#positions"><span class="t-no">Portefølje</span><span class="t-en" lang="en">Portfolio</span></a></li>
-      <li><a href="#team">Team</a></li>
-      <li><a href="#contact"><span class="t-no">Kontakt</span><span class="t-en" lang="en">Contact</span></a></li>
-    </ul>
-    <span class="footer-copy">© <span id="year">2026</span> Revora AS · Org. 937 241 860</span>
-  </footer>
-
+<section class="sky contact" id="contact">
+<div><h2><span class="t-no">Vurderer du å&nbsp;selge hotellet?</span><span class="t-en" lang="en">Considering selling your hotel?</span></h2>
+<p><span class="t-no">Ta kontakt hvis du er i en salgsprosess, eller vil vite hva eiendommen kan være verdt for en kjøper som oss. Samtalen er uforpliktende, og alle henvendelser behandles konfidensielt.</span><span class="t-en" lang="en">Get in touch if you are in a sale process, or want to know what the property may be worth to a buyer like us. The conversation is without obligation, and all enquiries are treated confidentially.</span></p>
+<img src="img/team-benk.jpg" alt="De tre partnerne i Revora på en benk" width="1600" height="1248" loading="lazy" /></div>
+<ul class="phones"><li><a href="tel:+4795179390"><span>Svein Arild Steen-Mevold</span><span>+47 951 79 390</span></a></li>
+<li><a href="tel:+4740473453"><span>Jonas Førde</span><span>+47 40 47 34 53</span></a></li>
+<li><a href="tel:+4792409060"><span>John Bjørnsen</span><span>+47 92 40 90 60</span></a></li>
+<li><a href="mailto:post@revora.no"><span><span class="t-no">E-post</span><span class="t-en" lang="en">Email</span></span><span>post@revora.no</span></a></li></ul>
+</section>
+</main>
+<footer><div><span>© <span id="year">2026</span> Revora AS</span><span>Bygdøy Allé 2, 0257 Oslo</span><span>Org.nr. 937 241 860</span></div></footer>
 </body>
 </html>
